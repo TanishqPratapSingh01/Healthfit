@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HealthFit — Your Daily Health Companion</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-bs-theme="light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><span class="text-primary">Health</span>Fit</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Stories</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-primary" href="login.php">Login / Sign up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero position-relative overflow-hidden">
+    <img class="hero__bg" alt="fitness-hero"
+      src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop" />
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-7 py-5 text-white">
+          <h1 class="display-4 fw-bolder reveal-up">Build Consistency, Not Excuses.</h1>
+          <p class="lead opacity-90 reveal-up delay-1">
+            Track workouts, analyze progress, and get personalized tips with our built-in assistant.
+          </p>
+          <a href="login.php" class="btn btn-light btn-lg reveal-up delay-2">
+            Get Started <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+        <div class="col-lg-5 py-5">
+          <div class="glass card border-0 p-3 reveal-up delay-3">
+            <h5 class="mb-3">Today’s Highlights</h5>
+            <ul class="list-unstyled small mb-0">
+              <li class="d-flex align-items-center mb-2"><i class="bi bi-activity me-2"></i>Smart BMI calculator</li>
+              <li class="d-flex align-items-center mb-2"><i class="bi bi-bar-chart-line me-2"></i>Progress charts</li>
+              <li class="d-flex align-items-center"><i class="bi bi-robot me-2"></i>Chatbot for quick tips</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-indicator" href="#features"><i class="bi bi-chevron-down"></i></a>
+  </header>
+
+  <!-- Features -->
+  <section id="features" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold reveal-up">What You’ll Get</h2>
+        <p class="text-muted reveal-up delay-1">Simple tools that make healthy living stick.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 reveal-up">
+          <div class="card h-100 feature-card">
+            <img class="card-img-top" alt="tracker"
+              src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop">
+            <div class="card-body">
+              <h5 class="card-title">Workout Tracker</h5>
+              <p class="card-text">Log sets, reps, distance — see streaks and trends over time.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal-up delay-1">
+          <div class="card h-100 feature-card">
+            <img class="card-img-top" alt="nutrition"
+              src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=1200&auto=format&fit=crop">
+            <div class="card-body">
+              <h5 class="card-title">Nutrition Nudge</h5>
+              <p class="card-text">Quickly estimate macros and get simple swaps, not strict rules.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal-up delay-2">
+          <div class="card h-100 feature-card">
+            <img class="card-img-top" alt="assistant"
+              src="https://images.unsplash.com/photo-1544796609-faa1b2cd3c93?q=80&w=1200&auto=format&fit=crop">
+            <div class="card-body">
+              <h5 class="card-title">Built-in Assistant</h5>
+              <p class="card-text">Ask for routines, reminders, and recovery tips via the chatbot.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="py-5 bg-gradient-light">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6 reveal-up">
+          <img class="rounded-4 shadow w-100" alt="programs"
+            src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1400&auto=format&fit=crop">
+        </div>
+        <div class="col-lg-6">
+          <h3 class="fw-bold reveal-up">Programs that fit your life</h3>
+          <p class="text-muted reveal-up delay-1">Choose from Beginner Burn, Strength 101, or Run Better plans.</p>
+          <a href="login.php" class="btn btn-outline-primary reveal-up delay-2">Try a plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <h3 class="fw-bold text-center mb-4 reveal-up">Member Stories</h3>
+      <div class="row g-4">
+        <div class="col-md-4 reveal-up">
+          <blockquote class="p-4 shadow rounded-4 bg-white h-100">
+            <p class="mb-2">“Three months in and I finally enjoy workouts.”</p>
+            <footer class="small text-muted">— Aditi, student</footer>
+          </blockquote>
+        </div>
+        <div class="col-md-4 reveal-up delay-1">
+          <blockquote class="p-4 shadow rounded-4 bg-white h-100">
+            <p class="mb-2">“The progress charts keep me consistent.”</p>
+            <footer class="small text-muted">— Vihaan, developer</footer>
+          </blockquote>
+        </div>
+        <div class="col-md-4 reveal-up delay-2">
+          <blockquote class="p-4 shadow rounded-4 bg-white h-100">
+            <p class="mb-2">“Love the in-app assistant for quick tips.”</p>
+            <footer class="small text-muted">— Meera, designer</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span class="small text-muted">© <span id="year"></span> HealthFit</span>
+      <a class="small" href="login.php">Dashboard</a>
+    </div>
+  </footer>
+
+  <!-- Chatbot Widget -->
+  <button id="chat-toggle" class="chat-toggle btn btn-primary"><i class="bi bi-chat-dots"></i></button>
+  <div id="chatbox" class="chatbox shadow-lg">
+    <div class="chatbox__header">
+      <strong><i class="bi bi-robot me-2"></i>CoachBot</strong>
+      <button class="btn btn-sm btn-outline-light" id="chat-close"><i class="bi bi-x"></i></button>
+    </div>
+    <div class="chatbox__body" id="chat-body"></div>
+    <form id="chat-form" class="chatbox__input">
+      <input type="text" class="form-control" id="chat-input" placeholder="Ask: 'Give me a 20-min HIIT'…" required />
+      <button class="btn btn-primary" type="submit"><i class="bi bi-send"></i></button>
+    </form>
+  </div>
+
+  <!-- Bootstrap + App JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
